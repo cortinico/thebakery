@@ -16,6 +16,7 @@ export const OG_WIDTH = 1200;
 // Ids the templates expose. The cover was drawn in Inkscape and kept its
 // generated names; episode-og.svg names them after what they hold.
 const COVER_NUMBER = 'tspan912-3';
+const COVER_NUMBER_GROUP = 'text910-0';
 const COVER_PHOTO = 'image1037';
 const OG_NUMBER = 'og-number-line1';
 const OG_PHOTO = 'image1037';
@@ -42,6 +43,11 @@ const OG_GUEST_MIN_SIZE = 2.5;
 const CAP_HEIGHT = 0.72;
 const TITLE_LEADING = 1.15;
 const GUEST_LEADING = 1.2;
+
+// The cover SVG uses the 100-series position by default. Keep the original
+// centered position when rendering two-digit episode numbers.
+const COVER_NUMBER_X = 28.95955;
+const LEGACY_COVER_NUMBER_X = 23.242884;
 
 // The guest line has to stay clearly subordinate to the title, and clearly
 // separated from it: without the cap a three line title shrinks to roughly the
@@ -492,6 +498,7 @@ export function linkOgImage(number: number): { episodePath: string; changed: boo
 export function renderCover(template: string, number: number, cover?: CoverImage, hosts: CoverImage[] = []): Buffer {
   let svg = fs.readFileSync(template, 'utf8');
   svg = setText(svg, COVER_NUMBER, template, `#${episodeId(number)}`);
+  svg = setCoverNumberPosition(svg, template, number >= 100 ? COVER_NUMBER_X : LEGACY_COVER_NUMBER_X);
   svg = setPhoto(svg, COVER_PHOTO, template, cover);
   svg = addHeadshots(svg, hosts.map((image, index) => ({
     image,
@@ -501,6 +508,17 @@ export function renderCover(template: string, number: number, cover?: CoverImage
     radius: 9.8,
   })));
   return renderPng(svg, COVER_WIDTH, template);
+}
+
+function setCoverNumberPosition(svg: string, template: string, x: number): string {
+  for (const [element, id] of [['text', COVER_NUMBER_GROUP], ['tspan', COVER_NUMBER]] as const) {
+    const tag = new RegExp(`<${element}\\b(?=[^>]*\\bid="${id}")[^>]*>`);
+    if (!tag.test(svg)) {
+      throw new Error(`Could not find ${element} (#${id}) in ${template}.`);
+    }
+    svg = svg.replace(tag, (match) => match.replace(/\bx="[^"]*"/, `x="${x}"`));
+  }
+  return svg;
 }
 
 // ---------- Guest photo for the website ----------
