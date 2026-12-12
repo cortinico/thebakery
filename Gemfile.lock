@@ -108,6 +108,7 @@ GEM
     nokogiri (1.18.8-x86_64-linux-musl)
       racc (~> 1.4)
     pathutil (0.16.2)
+    prism (1.9.0)
       forwardable-extended (~> 2.6)
     public_suffix (6.0.2)
     racc (1.8.1)
