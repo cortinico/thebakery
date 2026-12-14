@@ -26,7 +26,7 @@ podcast_duration: "46:51"
 podcast_length: 18971814
 ---
 
-<iframe src="https://open.spotify.com/embed-podcast/show/4jV6Yoz7D38sZJlYMzJm3k" width="100%" height="232" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/6RfeepupzJLyYftJ8yQA2J?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 Do Android developers still need Android Studio, or just any IDE? With AI agents writing and navigating more of our code, the IDE’s role is changing. However some tools such as debuggers & profilers are hard to replace.
 
