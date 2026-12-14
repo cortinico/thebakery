@@ -14,7 +14,7 @@ xmlns:rawvoice="http://www.rawvoice.com/rawvoiceRssModule/"
 <atom:link href="https://thebakery.dev/podcast.xml" rel="self" type="application/rss+xml" />
 <link>https://thebakery.dev</link>
 <description>The Developers' Bakery is a podcast about developer tooling and the people who build and use it. Hosted by Nicola Corti, Marco Gomiero and Paolo Rotolo, the show alternates between two formats. In Deep Dives we sit down with a guest and follow one story: a tool they built, a setup that changed how they work, a problem they couldn't stop thinking about. In Fresh from the Oven, the three of us pick a topic, from coding agents to Android platform changes, and dig in. Many episodes end with the Recipe of the Week: one small tool or trick from each host. Started in 2020, with 99 episodes of open source stories in the archive.</description>
-<lastBuildDate>Mon, 14 Dec 2026 12:06:14 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 14:11:14 +0000</lastBuildDate>
 <language>en-US</language>
 <sy:updatePeriod>hourly</sy:updatePeriod>
 <sy:updateFrequency>1</sy:updateFrequency>
@@ -40,6 +40,87 @@ xmlns:rawvoice="http://www.rawvoice.com/rawvoiceRssModule/"
 <itunes:category text="How To" />
 </itunes:category>
 
+    <item>
+        
+        <title>AI Weekly News Roundup</title>
+        <itunes:title>AI Weekly News Roundup</itunes:title>
+        <link>https://thebakery.dev/107/</link>
+        <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+        <dc:creator>Nicola Corti, Marco Gomiero, Paolo Rotolo</dc:creator>
+        <guid isPermaLink="true">https://thebakery.dev/107/</guid>
+        
+            <itunes:episodeType>full</itunes:episodeType>
+        
+        
+            <itunes:episode>107</itunes:episode>
+        
+
+        <enclosure url="https://dts.podtrac.com/redirect.m4a/hosting.thebakery.dev/107-thedevelopersbakery-ai-weekly-news-roundup.m4a" length="13707172" type="audio/x-m4a" />
+
+        <itunes:subtitle>A roundup of developer news: JetBrains' AI pivot, AI-written open-source PRs, Google's latest models, and more.</itunes:subtitle>
+        <itunes:summary>We catch up on the developer news we've been following, from JetBrains' evolving priorities and AI-generated open-source rewrites to Google's latest models, account lockouts, and new ways to use AI with local models and health data.</itunes:summary>
+
+        
+        <description>
+            <![CDATA[In this Fresh from the Oven episode, we round up the developer news we’ve been following: JetBrains’ new priorities, AI-generated open-source pull requests, Google’s latest Gemini models, and account lockout concerns. We also talk about using AI with personal health data and share tools for local models, presentations, and running....]]>
+        </description>
+        <content:encoded>
+            <![CDATA[<p>In this <em>Fresh from the Oven</em> episode, we round up the developer news we’ve been following: JetBrains’ new priorities, AI-generated open-source pull requests, Google’s latest Gemini models, and account lockout concerns. We also talk about using AI with personal health data and share tools for local models, presentations, and running.</p>
+
+<p>Enjoy the show 👨‍🍳</p>
+
+<h1 id="chapters">Chapters</h1>
+
+<ul>
+  <li><strong>00.00</strong> Intro</li>
+  <li><strong>00.46</strong> Episode Start</li>
+  <li><strong>01.18</strong> JetBrains at 26: what changes next?</li>
+  <li><strong>07.15</strong> AI rewrites, open source, and who maintains the code</li>
+  <li><strong>14.42</strong> Gemini’s return and the model shuffle</li>
+  <li><strong>18.39</strong> Google accounts, lockouts, and backing up your data</li>
+  <li><strong>25.19</strong> Turning health data into a running plan</li>
+  <li><strong>27.19</strong> Recipes of the week</li>
+  <li><strong>32.45</strong> Closing</li>
+</ul>
+
+<h1 id="resources">Resources</h1>
+
+<ul>
+  <li><i class="fas fa-link"></i> <a href="https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/">JetBrains at 26: Our Priorities</a></li>
+  <li><i class="fas fa-link"></i> <a href="https://kotlinfoundation.org/">Kotlin Foundation</a></li>
+  <li><i class="fas fa-link"></i> <a href="https://developers.google.com/health/libraries">Google Health libraries</a> - includes the Google Health CLI</li>
+  <li><i class="fas fa-link"></i> <a href="https://unsloth.ai/">Unsloth</a> - run and fine-tune models locally</li>
+  <li><i class="fab fa-github"></i> <a href="https://github.com/rock3r/ciacola">Ciacola</a> - an AI-assisted Compose Multiplatform presentation app</li>
+  <li><i class="fas fa-link"></i> <a href="https://openathlete.org/">OpenAthlete</a> · <i class="fab fa-github"></i> <a href="https://github.com/openathleteorg/openathlete">GitHub</a></li>
+</ul>
+
+<h1 id="hosts">Hosts</h1>
+
+<ul>
+  <li>Nicola: <i class="fab fa-github"></i> <a href="https://github.com/cortinico">@cortinico on GitHub</a> · <i class="fab fa-x-twitter"></i> <a href="https://x.com/cortinico">@cortinico on X</a></li>
+  <li>Marco: <i class="fab fa-github"></i> <a href="https://github.com/prof18">@prof18 on GitHub</a> · <i class="fab fa-x-twitter"></i> <a href="https://x.com/marcoGomier">@marcoGomier on X</a></li>
+  <li>Paolo: <i class="fab fa-github"></i> <a href="https://github.com/paolorotolo">@paolorotolo on GitHub</a> · <i class="fab fa-x-twitter"></i> <a href="https://x.com/paolorotolo">@paolorotolo on X</a></li>
+</ul>
+
+<h1 id="show-links">Show links</h1>
+
+<ul>
+  <li><i class="fas fa-link"></i> <a href="https://thebakery.dev">Podcast Website</a></li>
+  <li><i class="fab fa-spotify"></i> <a href="https://open.spotify.com/show/4jV6Yoz7D38sZJlYMzJm3k">The Developers’ Bakery on Spotify</a></li>
+  <li><i class="fas fa-podcast"></i> <a href="https://podcasts.apple.com/us/podcast/the-developers-bakery/id1542849034">The Developers’ Bakery on Apple Podcasts</a></li>
+  <li><i class="fab fa-x-twitter"></i> <a href="https://x.com/thebakerydev">@thebakerydev on X</a></li>
+  <li>Want to be a guest? <a href="https://thebakery.dev/guest">thebakery.dev/guest</a></li>
+</ul>]]>
+        </content:encoded>
+
+        <itunes:author>Nicola Corti, Marco Gomiero, Paolo Rotolo</itunes:author>
+        <itunes:image href="https://thebakery.dev/assets/images/episodes/107-cover.png" />
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:duration>33:28</itunes:duration>
+
+        
+    </item>
+    
     <item>
         
         <title>Do we still need Android Studio?</title>
