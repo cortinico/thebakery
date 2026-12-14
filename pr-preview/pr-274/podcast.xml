@@ -14,7 +14,7 @@ xmlns:rawvoice="http://www.rawvoice.com/rawvoiceRssModule/"
 <atom:link href="https://thebakery.dev/podcast.xml" rel="self" type="application/rss+xml" />
 <link>https://thebakery.dev</link>
 <description>The Developers' Bakery is a podcast about developer tooling and the people who build and use it. Hosted by Nicola Corti, Marco Gomiero and Paolo Rotolo, the show alternates between two formats. In Deep Dives we sit down with a guest and follow one story: a tool they built, a setup that changed how they work, a problem they couldn't stop thinking about. In Fresh from the Oven, the three of us pick a topic, from coding agents to Android platform changes, and dig in. Many episodes end with the Recipe of the Week: one small tool or trick from each host. Started in 2020, with 99 episodes of open source stories in the archive.</description>
-<lastBuildDate>Mon, 14 Dec 2026 12:05:27 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 13:53:10 +0000</lastBuildDate>
 <language>en-US</language>
 <sy:updatePeriod>hourly</sy:updatePeriod>
 <sy:updateFrequency>1</sy:updateFrequency>
@@ -42,8 +42,8 @@ xmlns:rawvoice="http://www.rawvoice.com/rawvoiceRssModule/"
 
     <item>
         
-        <title>What’s Baking Now? JetBrains, AI Models & Open Source</title>
-        <itunes:title>What’s Baking Now? JetBrains, AI Models & Open Source</itunes:title>
+        <title>AI Weekly News Roundup</title>
+        <itunes:title>AI Weekly News Roundup</itunes:title>
         <link>https://thebakery.dev/107/</link>
         <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
         <dc:creator>Nicola Corti, Marco Gomiero, Paolo Rotolo</dc:creator>
@@ -55,19 +55,17 @@ xmlns:rawvoice="http://www.rawvoice.com/rawvoiceRssModule/"
             <itunes:episode>107</itunes:episode>
         
 
-        <enclosure url="https://dts.podtrac.com/redirect.m4a/hosting.thebakery.dev/107-thedevelopersbakery-whats-baking-now-jetbrains-ai-models-open-source.m4a" length="TODO" type="audio/x-m4a" />
+        <enclosure url="https://dts.podtrac.com/redirect.m4a/hosting.thebakery.dev/107-thedevelopersbakery-ai-weekly-news-roundup.m4a" length="13707172" type="audio/x-m4a" />
 
-        <itunes:subtitle>We catch up on JetBrains' new priorities, AI models, open-source pull requests, and the latest developer news.</itunes:subtitle>
+        <itunes:subtitle>A roundup of developer news: JetBrains' AI pivot, AI-written open-source PRs, Google's latest models, and more.</itunes:subtitle>
         <itunes:summary>We catch up on the developer news we've been following, from JetBrains' evolving priorities and AI-generated open-source rewrites to Google's latest models, account lockouts, and new ways to use AI with local models and health data.</itunes:summary>
 
         
         <description>
-            <![CDATA[--> In this Fresh from the Oven episode, we round up the developer news we’ve been following: JetBrains’ new priorities, AI-generated open-source pull requests, Google’s latest Gemini models, and account lockout concerns. We also talk about using AI with personal health data and share tools for local models, presentations, and...]]>
+            <![CDATA[In this Fresh from the Oven episode, we round up the developer news we’ve been following: JetBrains’ new priorities, AI-generated open-source pull requests, Google’s latest Gemini models, and account lockout concerns. We also talk about using AI with personal health data and share tools for local models, presentations, and running....]]>
         </description>
         <content:encoded>
-            <![CDATA[-->
-
-<p>In this <em>Fresh from the Oven</em> episode, we round up the developer news we’ve been following: JetBrains’ new priorities, AI-generated open-source pull requests, Google’s latest Gemini models, and account lockout concerns. We also talk about using AI with personal health data and share tools for local models, presentations, and running.</p>
+            <![CDATA[<p>In this <em>Fresh from the Oven</em> episode, we round up the developer news we’ve been following: JetBrains’ new priorities, AI-generated open-source pull requests, Google’s latest Gemini models, and account lockout concerns. We also talk about using AI with personal health data and share tools for local models, presentations, and running.</p>
 
 <p>Enjoy the show 👨‍🍳</p>
 
@@ -118,7 +116,7 @@ xmlns:rawvoice="http://www.rawvoice.com/rawvoiceRssModule/"
         <itunes:author>Nicola Corti, Marco Gomiero, Paolo Rotolo</itunes:author>
         <itunes:image href="https://thebakery.dev/assets/images/episodes/107-cover.png" />
         <itunes:explicit>false</itunes:explicit>
-        <itunes:duration>TODO</itunes:duration>
+        <itunes:duration>33:28</itunes:duration>
 
         
     </item>
