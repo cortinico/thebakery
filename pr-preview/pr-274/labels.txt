@@ -1,0 +1,9 @@
+0.000	0.000	Intro
+46.000	46.000	Episode Start
+78.000	78.000	JetBrains at 26: what changes next?
+435.000	435.000	AI rewrites, open source, and who maintains the code
+882.000	882.000	Gemini’s return and the model shuffle
+1119.000	1119.000	Google accounts, lockouts, and backing up your data
+1519.000	1519.000	Turning health data into a running plan
+1639.000	1639.000	Recipes of the week
+1965.000	1965.000	Closing
