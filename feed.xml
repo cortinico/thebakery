@@ -1,4 +1,51 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://thebakery.dev/feed.xml" rel="self" type="application/atom+xml" /><link href="https://thebakery.dev/" rel="alternate" type="text/html" /><updated>2026-12-14T12:02:41+00:00</updated><id>https://thebakery.dev/feed.xml</id><title type="html">The Developers’ Bakery</title><subtitle>A podcast about developer tooling and the people who build and use it.</subtitle><author><name>The Developers&apos; Bakery</name><email>info@thebakery.dev</email></author><entry><title type="html">#106 - Do we still need Android Studio?</title><link href="https://thebakery.dev/106/" rel="alternate" type="text/html" title="#106 - Do we still need Android Studio?" /><published>2026-11-12T12:00:00+00:00</published><updated>2026-11-12T12:00:00+00:00</updated><id>https://thebakery.dev/106-do-we-still-need-android-studio</id><content type="html" xml:base="https://thebakery.dev/106/"><![CDATA[<iframe src="https://open.spotify.com/embed-podcast/show/4jV6Yoz7D38sZJlYMzJm3k" width="100%" height="232" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://thebakery.dev/feed.xml" rel="self" type="application/atom+xml" /><link href="https://thebakery.dev/" rel="alternate" type="text/html" /><updated>2026-12-14T14:09:57+00:00</updated><id>https://thebakery.dev/feed.xml</id><title type="html">The Developers’ Bakery</title><subtitle>A podcast about developer tooling and the people who build and use it.</subtitle><author><name>The Developers&apos; Bakery</name><email>info@thebakery.dev</email></author><entry><title type="html">#107 - AI Weekly News Roundup</title><link href="https://thebakery.dev/107/" rel="alternate" type="text/html" title="#107 - AI Weekly News Roundup" /><published>2026-12-12T12:00:00+00:00</published><updated>2026-12-12T12:00:00+00:00</updated><id>https://thebakery.dev/107-ai-weekly-news-roundup</id><content type="html" xml:base="https://thebakery.dev/107/"><![CDATA[<iframe src="https://open.spotify.com/embed-podcast/show/4jV6Yoz7D38sZJlYMzJm3k" width="100%" height="232" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+
+<p>In this <em>Fresh from the Oven</em> episode, we round up the developer news we’ve been following: JetBrains’ new priorities, AI-generated open-source pull requests, Google’s latest Gemini models, and account lockout concerns. We also talk about using AI with personal health data and share tools for local models, presentations, and running.</p>
+
+<p>Enjoy the show 👨‍🍳</p>
+
+<h1 id="chapters">Chapters</h1>
+
+<ul>
+  <li><strong>00.00</strong> Intro</li>
+  <li><strong>00.46</strong> Episode Start</li>
+  <li><strong>01.18</strong> JetBrains at 26: what changes next?</li>
+  <li><strong>07.15</strong> AI rewrites, open source, and who maintains the code</li>
+  <li><strong>14.42</strong> Gemini’s return and the model shuffle</li>
+  <li><strong>18.39</strong> Google accounts, lockouts, and backing up your data</li>
+  <li><strong>25.19</strong> Turning health data into a running plan</li>
+  <li><strong>27.19</strong> Recipes of the week</li>
+  <li><strong>32.45</strong> Closing</li>
+</ul>
+
+<h1 id="resources">Resources</h1>
+
+<ul>
+  <li><i class="fas fa-link"></i> <a href="https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/">JetBrains at 26: Our Priorities</a></li>
+  <li><i class="fas fa-link"></i> <a href="https://kotlinfoundation.org/">Kotlin Foundation</a></li>
+  <li><i class="fas fa-link"></i> <a href="https://developers.google.com/health/libraries">Google Health libraries</a> - includes the Google Health CLI</li>
+  <li><i class="fas fa-link"></i> <a href="https://unsloth.ai/">Unsloth</a> - run and fine-tune models locally</li>
+  <li><i class="fab fa-github"></i> <a href="https://github.com/rock3r/ciacola">Ciacola</a> - an AI-assisted Compose Multiplatform presentation app</li>
+  <li><i class="fas fa-link"></i> <a href="https://openathlete.org/">OpenAthlete</a> · <i class="fab fa-github"></i> <a href="https://github.com/openathleteorg/openathlete">GitHub</a></li>
+</ul>
+
+<h1 id="hosts">Hosts</h1>
+
+<ul>
+  <li>Nicola: <i class="fab fa-github"></i> <a href="https://github.com/cortinico">@cortinico on GitHub</a> · <i class="fab fa-x-twitter"></i> <a href="https://x.com/cortinico">@cortinico on X</a></li>
+  <li>Marco: <i class="fab fa-github"></i> <a href="https://github.com/prof18">@prof18 on GitHub</a> · <i class="fab fa-x-twitter"></i> <a href="https://x.com/marcoGomier">@marcoGomier on X</a></li>
+  <li>Paolo: <i class="fab fa-github"></i> <a href="https://github.com/paolorotolo">@paolorotolo on GitHub</a> · <i class="fab fa-x-twitter"></i> <a href="https://x.com/paolorotolo">@paolorotolo on X</a></li>
+</ul>
+
+<h1 id="show-links">Show links</h1>
+
+<ul>
+  <li><i class="fas fa-link"></i> <a href="https://thebakery.dev">Podcast Website</a></li>
+  <li><i class="fab fa-spotify"></i> <a href="https://open.spotify.com/show/4jV6Yoz7D38sZJlYMzJm3k">The Developers’ Bakery on Spotify</a></li>
+  <li><i class="fas fa-podcast"></i> <a href="https://podcasts.apple.com/us/podcast/the-developers-bakery/id1542849034">The Developers’ Bakery on Apple Podcasts</a></li>
+  <li><i class="fab fa-x-twitter"></i> <a href="https://x.com/thebakerydev">@thebakerydev on X</a></li>
+  <li>Want to be a guest? <a href="https://thebakery.dev/guest">thebakery.dev/guest</a></li>
+</ul>]]></content><author><name>The Developers&apos; Bakery</name><email>info@thebakery.dev</email></author><summary type="html"><![CDATA[We catch up on the developer news we've been following, from JetBrains' evolving priorities and AI-generated open-source rewrites to Google's latest models, account lockouts, and new ways to use AI with local models and health data.]]></summary></entry><entry><title type="html">#106 - Do we still need Android Studio?</title><link href="https://thebakery.dev/106/" rel="alternate" type="text/html" title="#106 - Do we still need Android Studio?" /><published>2026-11-12T12:00:00+00:00</published><updated>2026-11-12T12:00:00+00:00</updated><id>https://thebakery.dev/106-do-we-still-need-android-studio</id><content type="html" xml:base="https://thebakery.dev/106/"><![CDATA[<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/6RfeepupzJLyYftJ8yQA2J?utm_source=generator" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 <p>Do Android developers still need Android Studio, or just any IDE? With AI agents writing and navigating more of our code, the IDE’s role is changing. However some tools such as debuggers &amp; profilers are hard to replace.</p>
 
@@ -566,66 +613,4 @@
   <li><i class="fab fa-google-play"></i> <a href="https://podcasts.google.com/feed/aHR0cHM6Ly90aGViYWtlcnkuZGV2L3BvZGNhc3QueG1s">The Developers’ Bakery on Google Podcasts</a></li>
   <li><i class="fab fa-twitter"></i> <a href="https://twitter.com/thebakerydev">@thebakerydev on Twitter</a></li>
   <li><i class="fab fa-twitter"></i> <a href="https://twitter.com/cortinico">@cortinico on Twitter</a></li>
-</ul>]]></content><author><name>The Developers&apos; Bakery</name><email>info@thebakery.dev</email></author><summary type="html"><![CDATA[Hot Reloading your composable functions with Sebastian Sellmair]]></summary></entry><entry><title type="html">#97 - Bit with Gilad Shoham</title><link href="https://thebakery.dev/97/" rel="alternate" type="text/html" title="#97 - Bit with Gilad Shoham" /><published>2025-05-14T13:00:00+01:00</published><updated>2025-05-14T13:00:00+01:00</updated><id>https://thebakery.dev/097-bit</id><content type="html" xml:base="https://thebakery.dev/97/"><![CDATA[<iframe style="border-radius:12px" src="https://open.spotify.com/embed/episode/1t3PiXlm8R6IydnKBORFK0?utm_source=generator" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-
-<p>We’re back with a fresh new episode! 🍞🎉</p>
-
-<p>Today, we sit down with <a href="https://twitter.com/ShohamGilad"><strong>Gilad Shoham</strong></a>, Head of Engineering at <a href="https://bit.dev"><strong>Bit.dev</strong></a></p>
-
-<p>In this episode, Gilad will walk us through the fundamentals of Bit, how it enables <strong>composable architectures</strong>, and how development teams are using it as part of their workflow. We will touch on common challanges that developers are facing nowadays such as scaling teams, enabling them to be independent and move fast, while keeping the integration of the entire platform seamless.</p>
-
-<p>We will also touch on the future of <strong>AI-assisted development</strong> and how Bit.dev fits in this bigger picture.</p>
-
-<p>Enjoy the show 👨‍🍳</p>
-
-<h1 id="show-notes">Show Notes</h1>
-
-<ul>
-  <li><strong>00.00</strong> Intro</li>
-  <li><strong>00.51</strong> Episode Start</li>
-  <li><strong>01.15</strong> Gilad’s Introduction</li>
-  <li><strong>02.41</strong> What is Bit?</li>
-  <li><strong>04.01</strong> Composable Architecture</li>
-  <li><strong>08.04</strong> Bit &amp; Harmony</li>
-  <li><strong>13.21</strong> Popular use cases for Bit</li>
-  <li><strong>20.44</strong> Sharing UI components</li>
-  <li><strong>22.35</strong> Dependency hell</li>
-  <li><strong>28.20</strong> Extending Bit beyond JavaScript</li>
-  <li><strong>30.28</strong> What is open source of bit.dev?</li>
-  <li><strong>33.52</strong> Who’s using bit.dev?</li>
-  <li><strong>35.13</strong> How bit.dev started?</li>
-  <li><strong>37.31</strong> Bit.dev &amp; AI</li>
-  <li><strong>47.44</strong> Holistic AI</li>
-  <li><strong>55.14</strong> What AI of the future might look like</li>
-  <li><strong>58.19</strong> Futher reading</li>
-  <li><strong>61.15</strong> Where people can find you online?</li>
-</ul>
-
-<h1 id="resources">Resources</h1>
-
-<ul>
-  <li><i class="fab fa-github"></i> <a href="https://github.com/teambit/bit">teambit/bit on GitHub</a></li>
-  <li><i class="fas fa-link"></i> <a href="https://bit.dev/">Bit.dev Official Website</a></li>
-  <li><i class="fas fa-link"></i> <a href="https://bit.cloud/">Bit.cloud Official Website</a></li>
-  <li>Mentioned Resources
-    <ul>
-      <li><i class="fab fa-youtube"></i> <a href="https://www.youtube.com/watch?v=lgaqS0pmUzk">@Bitdev Youtube Channel</a></li>
-      <li><i class="fab fa-slack"></i> <a href="https://slack.bit.cloud/">Bit Slack Workspace</a></li>
-    </ul>
-  </li>
-  <li><i class="fas fa-link"></i> <a href="https://gilad.dev/">Gilad Personal Website</a></li>
-  <li><i class="fab fa-github"></i> <a href="https://github.com/GiladShoham">@GiladShoham on GitHub</a></li>
-  <li><i class="fab fa-twitter"></i> <a href="https://twitter.com/ShohamGilad">@ShohamGilad on Twitter</a></li>
-  <li><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/shohamgilad/">Gilad Shoham on LinkedIn</a></li>
-</ul>
-
-<h1 id="show-links">Show links</h1>
-
-<ul>
-  <li><i class="fas fa-link"></i> <a href="https://thebakery.dev">Podcast Website</a></li>
-  <li><i class="fab fa-spotify"></i> <a href="https://open.spotify.com/show/4jV6Yoz7D38sZJlYMzJm3k?si=AL3ske_0R_CKlEScMhYhug">The Developers’ Bakery on Spotify</a></li>
-  <li><i class="fas fa-podcast"></i> <a href="https://podcasts.apple.com/us/podcast/the-developers-bakery/id1542849034">The Developers’ Bakery on Apple Podcasts</a></li>
-  <li><i class="fab fa-google-play"></i> <a href="https://podcasts.google.com/feed/aHR0cHM6Ly90aGViYWtlcnkuZGV2L3BvZGNhc3QueG1s">The Developers’ Bakery on Google Podcasts</a></li>
-  <li><i class="fab fa-twitter"></i> <a href="https://twitter.com/thebakerydev">@thebakerydev on Twitter</a></li>
-  <li><i class="fab fa-twitter"></i> <a href="https://twitter.com/cortinico">@cortinico on Twitter</a></li>
-</ul>]]></content><author><name>The Developers&apos; Bakery</name><email>info@thebakery.dev</email></author><summary type="html"><![CDATA[Composable Architecture to scale your development workflow with Gilhad Shoham and bit.dev]]></summary></entry></feed>
+</ul>]]></content><author><name>The Developers&apos; Bakery</name><email>info@thebakery.dev</email></author><summary type="html"><![CDATA[Hot Reloading your composable functions with Sebastian Sellmair]]></summary></entry></feed>
