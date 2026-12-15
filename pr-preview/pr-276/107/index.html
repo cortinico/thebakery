@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <!-- begin _includes/seo.html --><title>#107 - AI Weekly News Roundup - The Developers’ Bakery</title>
+<meta name="description" content="We catch up on the developer news we’ve been following, from JetBrains’ evolving priorities and AI-generated open-source rewrites to Google’s latest models, account lockouts, and new ways to use AI with local models and health data.">
+
+
+  <meta name="author" content="The Developers' Bakery">
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="The Developers' Bakery">
+<meta property="og:title" content="#107 - AI Weekly News Roundup">
+<meta property="og:url" content="https://thebakery.dev/pr-preview/pr-276/107/">
+
+
+  <meta property="og:description" content="We catch up on the developer news we’ve been following, from JetBrains’ evolving priorities and AI-generated open-source rewrites to Google’s latest models, account lockouts, and new ways to use AI with local models and health data.">
+
+
+
+  <meta property="og:image" content="https://thebakery.dev/pr-preview/pr-276/assets/images/episodes/107-og.png">
+
+
+
+  <meta name="twitter:site" content="@thebakerydev">
+  <meta name="twitter:title" content="#107 - AI Weekly News Roundup">
+  <meta name="twitter:description" content="We catch up on the developer news we’ve been following, from JetBrains’ evolving priorities and AI-generated open-source rewrites to Google’s latest models, account lockouts, and new ways to use AI with local models and health data.">
+  <meta name="twitter:url" content="https://thebakery.dev/pr-preview/pr-276/107/">
+
+  
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://thebakery.dev/pr-preview/pr-276/assets/images/episodes/107-og.png">
+  
+
+  
+    <meta name="twitter:creator" content="@thebakerydev">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="The Developers' Bakery">
+  
+
+  
+    <meta name="twitter:label2" content="Published in">
+    <meta name="twitter:data2" content="">
+  
+
+
+
+  <meta property="article:published_time" content="2026-12-12T12:00:00+00:00">
+
+
+
+
+
+
+<link rel="canonical" href="https://thebakery.dev/pr-preview/pr-276/107/">
+
+
+
+
+
+
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "The Developers' Bakery",
+      "url": "https://thebakery.dev/pr-preview/pr-276",
+      "sameAs": ["https://x.com/thebakerydev","https://x.com/cortinico"]
+    }
+  </script>
+
+
+
+
+
+
+
+
+<link href="/podcast.xml" type="application/rss+xml" rel="alternate" title="The Developers' Bakery Podcast Feed">
+<!-- end _includes/seo.html -->
+
+  <link rel="alternate" type="application/rss+xml" title="The Developers' Bakery (podcast feed)" href="https://thebakery.dev/pr-preview/pr-276/podcast">
+  <link type="application/atom+xml" rel="alternate" href="https://thebakery.dev/pr-preview/pr-276/feed.xml" title="The Developers&apos; Bakery" />
+  <link rel="icon" href="/pr-preview/pr-276/favicon.ico">
+  <link rel="apple-touch-icon" href="/pr-preview/pr-276/assets/images/avatar.png">
+  <meta name="theme-color" content="#FED46D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Rubik:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Icons used inside older show notes (fa-github, fa-link, ...) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="/pr-preview/pr-276/assets/css/main.css">
+</head>
+<body class="page-episode">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap nav">
+  <a class="brand" href="/pr-preview/pr-276/" aria-label="The Developers' Bakery, home">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M17 22 L5 32 L17 42" fill="none" stroke="#45423D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M47 22 L59 32 L47 42" fill="none" stroke="#45423D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><g transform="rotate(26 32 32)"><rect x="28.5" y="3" width="7" height="12" rx="3.5" fill="#F0D6AB" stroke="#45423D" stroke-width="3"/><rect x="28.5" y="49" width="7" height="12" rx="3.5" fill="#F0D6AB" stroke="#45423D" stroke-width="3"/><rect x="24" y="14" width="16" height="36" rx="2" fill="#F0D6AB" stroke="#45423D" stroke-width="3"/></g></svg>
+
+    <span>The Developers<span class="apos">’</span><br>Bakery</span>
+  </a>
+  <nav aria-label="Main"><ul>
+    <li><a href="/pr-preview/pr-276/episodes" aria-current="page">Episodes</a></li>
+    <li><a href="/pr-preview/pr-276/#formats">Formats</a></li>
+    <li><a href="/pr-preview/pr-276/about">About</a></li>
+    <li><a href="/pr-preview/pr-276/guest">Be a guest</a></li>
+  </ul></nav>
+  <a class="btn" href="#player">Listen</a>
+</header>
+
+<main id="main">
+<section class="wrap ep-head">
+  <div>
+    <p class="crumb mono"><a href="/pr-preview/pr-276/episodes">Episodes</a> / #107</p>
+    <div class="numrow"><span class="n">#107</span><span class="stamp stamp--oven">Fresh from the Oven</span></div>
+    <h1>AI Weekly News Roundup</h1>
+    <p class="excerpt">A roundup of developer news: JetBrains' AI pivot, AI-written open-source PRs, Google's latest models, and more.</p>
+    <div class="meta">
+      <span class="people"><img src="/pr-preview/pr-276/assets/images/hosts/cortinico.jpg" alt="Nicola" width="44" height="44" loading="lazy"><img src="/pr-preview/pr-276/assets/images/hosts/prof18.jpg" alt="Marco" width="44" height="44" loading="lazy"><img src="/pr-preview/pr-276/assets/images/hosts/paolorotolo.jpg" alt="Paolo" width="44" height="44" loading="lazy"></span>
+
+      <span class="mono">Nicola, Marco & Paolo · 12 Dec 2026 · 33:28</span>
+    </div>
+  </div>
+  <img class="art" src="/pr-preview/pr-276/assets/images/episodes/107-cover.png" alt="Episode 107 artwork" width="340" height="340">
+</section>
+
+<section class="wrap player" id="player">
+  <div class="embed" data-player><iframe src="https://open.spotify.com/embed-podcast/show/4jV6Yoz7D38sZJlYMzJm3k" width="100%" height="232" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe></div>
+  <div class="also"><span class="mono" style="opacity:.7">Also on</span>
+    <a class="btn btn--ghost btn--sm" href="https://open.spotify.com/show/4jV6Yoz7D38sZJlYMzJm3k">Spotify</a>
+    <a class="btn btn--ghost btn--sm" href="https://podcasts.apple.com/us/podcast/the-developers-bakery/id1542849034">Apple Podcasts</a>
+    <a class="btn btn--ghost btn--sm" href="https://pca.st/vq8ml6pl">Pocket Casts</a>
+    <a class="btn btn--ghost btn--sm" href="/pr-preview/pr-276/podcast">RSS</a>
+  </div>
+</section>
+
+<section class="paper notes">
+  <div class="wrap">
+    <article class="prose" data-notes>
+      
+
+<p>In this <em>Fresh from the Oven</em> episode, we round up the developer news we’ve been following: JetBrains’ new priorities, AI-generated open-source pull requests, Google’s latest Gemini models, and account lockout concerns. We also talk about using AI with personal health data and share tools for local models, presentations, and running.</p>
+
+<p>Enjoy the show 👨‍🍳</p>
+
+<h1 id="chapters">Chapters</h1>
+
+<ul>
+  <li><strong>00.00</strong> Intro</li>
+  <li><strong>00.46</strong> Episode Start</li>
+  <li><strong>01.18</strong> JetBrains at 26: what changes next?</li>
+  <li><strong>07.15</strong> AI rewrites, open source, and who maintains the code</li>
+  <li><strong>14.42</strong> Gemini’s return and the model shuffle</li>
+  <li><strong>18.39</strong> Google accounts, lockouts, and backing up your data</li>
+  <li><strong>25.19</strong> Turning health data into a running plan</li>
+  <li><strong>27.19</strong> Recipes of the week</li>
+  <li><strong>32.45</strong> Closing</li>
+</ul>
+
+
+      <h2 id="recipe-of-the-week">Recipe of the Week</h2>
+      <div class="recipe-cards">
+        <div class="card recipe">
+          <div class="who"><img src="/pr-preview/pr-276/assets/images/hosts/paolorotolo.jpg" alt="" width="26" height="26"><span class="mono">Paolo</span></div>
+          <h3><a href="https://unsloth.ai/">Unsloth</a></h3>
+          <p>Run and fine-tune AI models locally.</p>
+        </div>
+        <div class="card recipe">
+          <div class="who"><img src="/pr-preview/pr-276/assets/images/hosts/prof18.jpg" alt="" width="26" height="26"><span class="mono">Marco</span></div>
+          <h3><a href="https://github.com/rock3r/ciacola">Ciacola</a></h3>
+          <p>An open-source Compose Multiplatform app for building presentations with help from an AI agent.</p>
+        </div>
+        <div class="card recipe">
+          <div class="who"><img src="/pr-preview/pr-276/assets/images/hosts/cortinico.jpg" alt="" width="26" height="26"><span class="mono">Nicola</span></div>
+          <h3><a href="https://openathlete.org/">OpenAthlete</a></h3>
+          <p>An open-source, self-hostable platform for coaches and athletes.</p>
+        </div>
+      </div>
+
+      <h1 id="resources">Resources</h1>
+
+<ul>
+  <li><i class="fas fa-link"></i> <a href="https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/">JetBrains at 26: Our Priorities</a></li>
+  <li><i class="fas fa-link"></i> <a href="https://kotlinfoundation.org/">Kotlin Foundation</a></li>
+  <li><i class="fas fa-link"></i> <a href="https://developers.google.com/health/libraries">Google Health libraries</a> - includes the Google Health CLI</li>
+  <li><i class="fas fa-link"></i> <a href="https://unsloth.ai/">Unsloth</a> - run and fine-tune models locally</li>
+  <li><i class="fab fa-github"></i> <a href="https://github.com/rock3r/ciacola">Ciacola</a> - an AI-assisted Compose Multiplatform presentation app</li>
+  <li><i class="fas fa-link"></i> <a href="https://openathlete.org/">OpenAthlete</a> · <i class="fab fa-github"></i> <a href="https://github.com/openathleteorg/openathlete">GitHub</a></li>
+</ul>
+
+<h1 id="hosts">Hosts</h1>
+
+<ul>
+  <li>Nicola: <i class="fab fa-github"></i> <a href="https://github.com/cortinico">@cortinico on GitHub</a> · <i class="fab fa-x-twitter"></i> <a href="https://x.com/cortinico">@cortinico on X</a></li>
+  <li>Marco: <i class="fab fa-github"></i> <a href="https://github.com/prof18">@prof18 on GitHub</a> · <i class="fab fa-x-twitter"></i> <a href="https://x.com/marcoGomier">@marcoGomier on X</a></li>
+  <li>Paolo: <i class="fab fa-github"></i> <a href="https://github.com/paolorotolo">@paolorotolo on GitHub</a> · <i class="fab fa-x-twitter"></i> <a href="https://x.com/paolorotolo">@paolorotolo on X</a></li>
+</ul>
+
+
+    </article>
+
+    <aside class="side">
+      <div class="card card--butter mic">
+        <span class="mono">On the mic</span>
+        <div class="row"><img src="/pr-preview/pr-276/assets/images/hosts/cortinico.jpg" alt="" width="44" height="44" loading="lazy"><div><b>Nicola Corti</b><small><a href="https://github.com/cortinico">@cortinico</a> · Host</small></div></div>
+        <div class="row"><img src="/pr-preview/pr-276/assets/images/hosts/prof18.jpg" alt="" width="44" height="44" loading="lazy"><div><b>Marco Gomiero</b><small><a href="https://github.com/prof18">@prof18</a> · Host</small></div></div>
+        <div class="row"><img src="/pr-preview/pr-276/assets/images/hosts/paolorotolo.jpg" alt="" width="44" height="44" loading="lazy"><div><b>Paolo Rotolo</b><small><a href="https://github.com/paolorotolo">@paolorotolo</a> · Host</small></div></div>
+      </div>
+      <div class="card share">
+        <span class="mono">Share this episode</span>
+        <b>thebakery.dev/107</b>
+        <button type="button" data-copy="https://thebakery.dev/pr-preview/pr-276/107/">Copy link</button> ·
+        <a href="https://x.com/intent/post?url=https%3A%2F%2Fthebakery.dev%2Fpr-preview%2Fpr-276%2F107%2F&amp;text=AI+Weekly+News+Roundup">X</a> ·
+        <a href="https://bsky.app/intent/compose?text=AI+Weekly+News+Roundup+https%3A%2F%2Fthebakery.dev%2Fpr-preview%2Fpr-276%2F107%2F">Bluesky</a> ·
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fthebakery.dev%2Fpr-preview%2Fpr-276%2F107%2F">LinkedIn</a>
+      </div>
+      <div class="card card--ink">
+        <b>Got a story worth baking?</b>
+        <a href="/pr-preview/pr-276/guest">We're looking for Deep Dive guests. Pitch an episode →</a>
+      </div>
+    </aside>
+  </div>
+</section>
+<section class="rack more" aria-labelledby="more-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="mono eyebrow-label">Previous &amp; next</p><h2 class="title" id="more-title">More from the oven</h2></div>
+      <a class="btn btn--butter" href="/pr-preview/pr-276/episodes">All episodes</a>
+    </div>
+    <div class="bar" aria-hidden="true"></div>
+    <ol class="tickets tickets--wrap"><li class="ticket-wrap" style="--i:0" data-format="fresh-from-the-oven" data-search="106 do we still need android studio? nicola, marco &amp; paolo how ai agents are changing android development, from the ide to the command line"><span class="clip" aria-hidden="true"></span><article class="ticket">
+  <div class="ticket__top"><span class="ticket__num">#106</span><span class="people"><img src="/pr-preview/pr-276/assets/images/hosts/cortinico.jpg" alt="Nicola" width="44" height="44" loading="lazy"><img src="/pr-preview/pr-276/assets/images/hosts/prof18.jpg" alt="Marco" width="44" height="44" loading="lazy"><img src="/pr-preview/pr-276/assets/images/hosts/paolorotolo.jpg" alt="Paolo" width="44" height="44" loading="lazy"></span>
+</div>
+  <span class="stamp stamp--oven">Fresh from the Oven</span>
+  <h4><a href="/pr-preview/pr-276/106/">Do we still need Android Studio?</a></h4><p class="who">Nicola, Marco & Paolo</p>
+  <dl><dt>Bake time</dt><dd>46:51</dd><dt>Out</dt><dd>12 Nov 2026</dd></dl></article></li>
+
+    </ol>
+    <div class="nextprev mono"><a href="/pr-preview/pr-276/106/">← Previous: #106</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 The Developers' Bakery</span>
+    <nav aria-label="Footer">
+      <a href="https://x.com/thebakerydev">@thebakerydev</a>
+      <a href="mailto:info@thebakery.dev">info@thebakery.dev</a>
+      <a href="/pr-preview/pr-276/podcast">RSS feed</a>
+      <a href="https://buymeacoffee.com/cortinico">Buy us a coffee</a>
+    </nav>
+  </div>
+</footer>
+<script src="/pr-preview/pr-276/assets/js/site.js" defer></script>
+</body>
+</html>
