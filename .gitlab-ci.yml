@@ -1,4 +1,4 @@
-image: ruby:4.0
+image: ruby:4.1
 
 variables:
   JEKYLL_ENV: production
